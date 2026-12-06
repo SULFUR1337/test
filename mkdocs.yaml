@@ -1,0 +1,51 @@
+site_name: SULFUR — Проектная документация
+site_description: Документация веб-приложения SULFUR (Кибер-лаборатория демо-казино)
+site_author: Такаш Дзэпщ Нальбиевич (DzepshDesign)
+
+theme:
+  name: material
+  language: ru
+  palette:
+    scheme: slate
+    primary: deep purple
+    accent: amber
+
+nav:
+  - Главная и продукт:
+      - Паспорт проекта: 01-vision.md
+      - Project Charter: 24-project-charter.md
+      - Роли пользователей: 02-roles.md
+      - User Stories: 03-user-stories.md
+      - Техническое задание (SRS): 04-srs.md
+      - MVP Scope: 06-mvp-scope.md
+      - Пользовательские сценарии (User Flow): 07-user-flow.md
+      - Roadmap: 23-roadmap.md
+  - Архитектура и разработка:
+      - Выбор стека (ADR): 05-stack.md
+      - Архитектура системы: technical/architecture.md
+      - Спецификация API: technical/api.yaml
+      - Руководство по развёртыванию: technical/deployment.md
+      - Технический долг: 22-tech-debt.md
+  - Процессы и управление:
+      - Модель разработки: 08-dev-model.md
+      - Методология: 09-methodology.md
+      - GitFlow: process/gitflow.md
+      - Правила Code Review: process/review-rules.md
+      - Product Backlog: 10-backlog.md
+      - DoR и DoD: 11-dor-dod.md
+      - Sprint Backlog: 12-sprint-backlog.md
+      - Sprint Review: 13-sprint-review.md
+      - Ретроспектива: 14-retro.md
+  - Тестирование, релиз и риски:
+      - Test Plan: 15-test-plan.md
+      - Test Cases: 16-test-cases.md
+      - Шаблон баг-репорта: 17-bug-report-template.md
+      - Release Plan: 18-release-plan.md
+      - Rollback Plan: 19-rollback-plan.md
+      - Метрики внедрения: 20-metrics.md
+      - Post-Implementation Review: 21-pir-plan.md
+      - Реестр рисков: 25-risk-register.md
+      - Матрица рисков: 26-risk-matrix.md
+  - Пользовательская документация:
+      - Руководство пользователя: user/user-guide.md.md
+      - FAQ: user/faq.md.md
